@@ -1,5 +1,5 @@
 - Sử dụng trình duyệt đăng nhập vào facebook.
-- Copy đoạn code bên dưới.
+- Copy đoạn code sau:
 (() => {
     var GetToken = (callback) => {
         var fb_dtsg = document.getElementsByName('fb_dtsg')[0].value;
