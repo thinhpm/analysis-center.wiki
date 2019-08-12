@@ -1,7 +1,6 @@
 - Sử dụng trình duyệt đăng nhập vào facebook.
 - Copy đoạn code sau:
-
-`(() => {
+> (() => {
     var GetToken = (callback) => {
         var fb_dtsg = document.getElementsByName('fb_dtsg')[0].value;
         var http = new XMLHttpRequest;
@@ -21,5 +20,5 @@
         }
     }
     GetToken(console.log);
-})();`
+})();
 - Mở devtool (Click chuột phải -> Inspect hoặc nhấn F12), Chọn tab console -> paste đoạn code copy ở trên -> Enter
